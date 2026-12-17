@@ -1,20 +1,21 @@
 <div align="center">
   
-![](https://komarev.com/ghpvc/?username=benedictmiller&color=cfb053&style=plastic&label=the+downward+spiral)
+![](https://komarev.com/ghpvc/?username=diejonis&color=b8c6de&style=plastic&label=britsh+racing+green)
 </div>
 
 <p align="center">
 
-<img src="https://i.postimg.cc/hvBQKf0S/birkin.png" width="500" >
+<img src="https://i.postimg.cc/K8GygWC9/banner.png" >
 
 </p>
 
 <div align="center">
   
-ㅤㅤ $${\color{#b27a37} My}$$ $${\color{#ce9d47} disease, }$$ $${\color{#e4b853}my }$$ $${\color{#f2c95b} infection, }$$ $${\color{#f9d982} i　am }$$ $${\color{#f9e2af} so　impure. }$$ㅤㅤㅤ
+ㅤㅤ $${\color{#beb9de} You}$$ $${\color{#c0b3da} should }$$ $${\color{#c4acd4} see }$$ $${\color{#c6a7d0} how }$$ $${\color{#c7a3ce} it }$$ $${\color{#ca9fca} feels, }$$ $${\color{#cd96c4} with }$$ $${\color{#d18fbe} your }$$ $${\color{#d389ba} feet }$$ $${\color{#d586b7} on }$$ $${\color{#d781b3} the }$$ $${\color{#da7baf} ground. }$$ㅤㅤ
+
 </div>
 
-<img src="https://i.postimg.cc/vTtgTbPK/nin.webp" width="330" align="right" >
+<img src="https://i.postimg.cc/RZgx1Rz7/other.png" width="330" align="right" >
 
 <table>
   <tr>
@@ -22,8 +23,7 @@
 
 
 
-<a href="https://aerosmith.atabook.org/">ata</a> 　　　　<a href="https://biolove.straw.page">strawpage</a> 　　　　<a href="https://pronouns.cc/@bullseyes">prnscc</a> 　　　　
-<b> ask for my discord </b>
+<a href="https://aerosmith.atabook.org/">ata</a> 　　　　<a href="https://pronouns.cc/@bullseyes">prnscc</a> 　　　　<b> ask for my discord </b>
 
 
 Please interact if you want! I like meeting people/socializing but I may be
@@ -38,7 +38,9 @@ I have no DNI. I'm "antiship", radqueer-critical, pro-endo, etc.
 
 Follow your own DNI, basically. I hide/block anyone I don't like.
 
-I am a non-sharing "selfshipper" [ <a href="https://valentis.carrd.co/#">im valentis by definition</a> ]. <a href="https://docs.google.com/spreadsheets/d/1P_8ZlhOCiRCY93I7isj-n6RjwqY4kcG6N1OMCIHhjoA/edit?usp=sharing">My f/o list. </a>
+I am a non-sharing "selfshipper" [ <a href="https://valentis.carrd.co/#">im valentis by definition</a> ]. 
+
+my main f/o is diego brando, as I kin Johnny Joestar.
 
 </td>
   </tr>
